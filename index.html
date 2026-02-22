@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Smart Priority Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <h1>Smart Priority Dashboard</h1>
+  </header>
+
+  <!-- Login Section -->
+  <section id="loginSection">
+    <h2> Login </h2>
+    <form id="loginForm">
+      <label>Username:
+        <input type="text" id="username" required>
+      </label>
+      <label>Password:
+        <input type="password" id="password" required>
+      </label>
+      <button type="submit">Login</button>
+    </form>
+  </section>
+
+  <!-- Add Task Section -->
+  <section id="addTaskSection" style="display:none;">
+    <h2>Add Task</h2>
+
+    <!-- Task Title -->
+    <label for="taskTitle" class="task-title-label">Task Title:</label>
+    <input type="text" id="taskTitle" placeholder="Enter task title" class="task-title-input">
+
+    <!-- Urgency Buttons -->
+    <div class="input-group">
+      <p>Urgency:</p>
+      <div id="urgencyButtons" class="buttons-container"></div>
+    </div>
+
+    <!-- Impact Description -->
+    <label for="impactDesc">Description:</label>
+    <textarea id="impactDesc" rows="3" placeholder="Write a short description or notes" class="impact-input"></textarea>
+
+    <!-- Cost Input -->
+    <label for="costInput">Cost (number):</label>
+    <input type="number" id="costInput" min="1" max="1000" value="1" class="cost-input">
+
+    <!-- Submit & Dashboard Buttons -->
+    <button id="submitTask">Submit Task</button>
+    <button id="goToDashboard">Go to Dashboard</button>
+  </section>
+
+  <!-- Dashboard Section -->
+  <section id="dashboardSection" style="display:none;">
+    <h2>All Tasks</h2>
+    <div id="taskList">
+      <!-- Task cards will appear here -->
+    </div>
+    <button id="addNewTask"> Back </button>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
